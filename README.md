@@ -7,7 +7,7 @@
 A Jellyfin plugin that adds your local TV stations to Live TV, using the free live streams on the stations' own websites. When one of your teams is on over-the-air TV, a *Local Sports* channel switches to the station airing the game.
 
 <p align="center">
-  <img src="docs/images/banner.svg" alt="Local Broadcast for Jellyfin: your local TV stations in Jellyfin Live TV, local sports first" width="860">
+  <img src="docs/images/demo.gif" alt="Testing a station in the plugin settings, the stations as Jellyfin Live TV channels, and the guide with Local Sports playing a game (made-up demo data)" width="860">
 </p>
 
 > [!TIP]
@@ -27,6 +27,10 @@ A Jellyfin plugin that adds your local TV stations to Live TV, using the free li
 - **Fast for Anvato stations.** Stations whose player is Anvato (Nexstar's FOX and CW stations, among others) get a fresh stream in under half a second, without opening a browser, after the first visit to their page.
 - **Test now.** See what the sidecar finds on a station's page, or why it can't play it.
 - **Stays on your server.** No telemetry and no accounts. See [PRIVACY.md](PRIVACY.md).
+
+<p align="center">
+  <img src="docs/images/banner.svg" alt="Local Broadcast for Jellyfin: your local TV stations in Jellyfin Live TV, local sports first" width="860">
+</p>
 
 <table>
   <tr>
